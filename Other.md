@@ -31,7 +31,7 @@ A sample might look like this:
 
 ![Imgur](http://i.imgur.com/FNlRaEN.png)
 
-### GetEditorStyle
+### GUIDrawRect
 
 ```csharp
 public static void GUIDrawRect(Rect position, Color color)
